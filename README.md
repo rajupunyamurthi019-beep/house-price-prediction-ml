@@ -228,9 +228,10 @@ The application allows users to enter property details and obtain an estimated h
 - Experiment with additional regression algorithms.
 - Improve model performance.
 - Deploy the application online.
+  
 
 ## 15. Author
 
-**Raju**
+**Raju Punyamurthi**
 
 Machine Learning Project – House Price Prediction
