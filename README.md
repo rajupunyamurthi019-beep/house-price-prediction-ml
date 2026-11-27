@@ -1,5 +1,12 @@
 # House Price Prediction Using Machine Learning
 
+## 🚀 Live Demo
+
+Want to try the House Price Prediction application? Click the link below to explore and use it.
+
+[🏠 Try the Live Application](https://house-price-prediction-ml-xh8gowp5zhnmdtebv5hfsx.streamlit.app/)
+
+
 ## 1. Project Overview
 
 This project focuses on building a supervised Machine Learning regression model to predict house prices based on property-related features.
